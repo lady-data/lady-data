@@ -1,4 +1,4 @@
-# Hi, I'm Cristina Caro Gonzalez 👋
+# Hi, I'm Cristina 👋
  
 **AI & Analytics Leader** with a strong foundation in mathematics, passionate about leveraging machine learning and AI to solve real-world problems.
  
